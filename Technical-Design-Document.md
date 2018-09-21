@@ -17,8 +17,12 @@ Add in authentication to restrict user access to the database.
 * It is required in this project to include a use case where a complex search query is allowed. So we will need to learn about how to dissect the complex query and extract correct information from it for further processing.
 * We also need to learn about the conventions for API documentation, so that we could document APIs appropriately.
 
-
 ### A high-level architecture of your application (data models and how they will likely interact)
+1. User submit request through API.
+1. Information is extracted from the request according to the design rule of the API.
+1. The information is processed by the logic and further converted to database operation. The database should contain at least 3 tables: users/borrowers table, books table, and a borrowers-books relationship table. Basically, database operation includes create, read, update and delete operation on the tables in the database.
+1. After database operation is completed, a response is generated and returned to the user.
+
 ### What areas are ambiguous - what might be open to interpretation?
 Users: Is the book owner the only user of the service? will there be different types of users?
 

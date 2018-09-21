@@ -1,5 +1,5 @@
 ### Background
-A person has an enormous collection of books and is kind enough to lend then to people for a period of time. He wants the books to be organized and discoverable. The book library needs to be searchable by Author, Subject, Genre, Time Period. We aim to design an API to ease the process of searching, lending and returning the books.
+A person has an enormous collection of books and is kind enough to lend then to people for a period of time. He wants the books to be organized and discoverable. The book library needs to be searchable by Author, Subject, Genre and Time Period. We aim to design an API to ease the process of searching, lending and returning the books.
 
 ### What are the big tasks that you need to accomplish
 

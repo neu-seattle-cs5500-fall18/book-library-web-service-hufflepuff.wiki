@@ -1,19 +1,14 @@
 ### What are the big tasks that you need to accomplish
 
 #### Database Design
-
 Design the scheme for data models. There should be at least 2 data models for the purpose of this project, the User Model and the Book Model. 
 #### Database Operation
-
 Design basic model services, including create, get, update, delete, etc.
 #### Logic
-
 Design methods to interpret the requests passed from API, process the request through database operation, and then send results back to users.
 #### API implementation
-
 Design and implement the APIs as required by the various use cases.
 #### Authentication
-
 Add in authentication to restrict user access to the database.
 
 ### What types of technologies are you are going to need to use / learn about

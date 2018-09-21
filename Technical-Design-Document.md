@@ -15,9 +15,11 @@ Add in authentication to restrict user access to the database.
 * This is the first time we are using the Flask platform. So the development of API services in Flask is definitely something that we need to learn about.
 * The design of database in postgreSQL is also something that we need to learn about.
 * It is required in this project to include a use case where a complex search query is allowed. So we will need to learn about how to dissect the complex query and extract correct information from it for further processing.
-
+* We also need to learn about the conventions for API documentation, so that we could document APIs appropriately.
 
 
 ### A high-level architecture of your application (data models and how they will likely interact)
 ### What areas are ambiguous - what might be open to interpretation?
+Users: Is the book owner the only user of the service? will there be different types of users?
+
 ### Any open questions your team has about the project that may be answered later

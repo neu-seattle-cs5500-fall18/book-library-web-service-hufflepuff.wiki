@@ -1,8 +1,8 @@
-Press Release
+### Press Release
 
 
 
-FAQ:
+### FAQ
 Q: Will the service remind me when the due dates for loan-out books are approaching?
 A: The current version of service does not have this functionality, but it might be implemented in further versions.
 

@@ -25,12 +25,18 @@ Add in authentication to restrict user access to the database.
 * We need to learn about Restful API design principles and implement those for our API. We also need to figure out the error codes to return when an API is throwing out an error.
 
 ### A high-level architecture of your application (data models and how they will likely interact)
-1. User submit request through API.
-1. Information is extracted from the request according to the design rule of the API.
-1. The information is processed by the logic and further converted to database operation. The database should contain at least 3 tables: users/borrowers table, books table, and a borrowers-books relationship table. Basically, database operation includes create, read, update and delete operation on the tables in the database.
-1. After database operation is completed, a response is generated and returned to the user.
+1. The User submits a request through calling an API endpoint.
+2. Information is extracted from the request according to the design rule of the API.
+3. The information is processed by the logic and necessary calls to database operations are sent. The database should contain at least 3 tables: 
+    a. users/borrowers table, 
+    b. books table, and 
+    c. a borrowers-books relationship table. 
+Basically, database operations includes create, read, update and delete operations on the tables in the database.
+4. After database operation is completed, a response is generated and returned to the API which in-turn creates a response and returns to the user.
 
 ### What areas are ambiguous - what might be open to interpretation?
 Users: Is the book owner the only user of the service? will there be different types of users?
+Books: Are there different versions/Revisions of a book in the catalog?
+       Are there multiple copies of a single book?
 
 ### Any open questions your team has about the project that may be answered later

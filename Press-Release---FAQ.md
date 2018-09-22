@@ -8,3 +8,15 @@ The book catalog is an application designed to help with the management of an en
 
 * Q: Is there a limit on the number of books I could manage using this service?
 * A: Of course not. You could store and manage as many books as you want using our service.
+
+* Q: Is the API free to use?
+* A: Of course, we want people to use our API.
+
+* Q: Does it support both iOS and Android?
+* A: Yes, it can be used from all devices mobile/remote/stationary.
+
+* Q: Do you have a customer feedback form or system?
+* A: Yes, we value the opinion of our customers.
+
+* Q: Can I donate books to this library?
+* A: We appreciate donations, but check back later.

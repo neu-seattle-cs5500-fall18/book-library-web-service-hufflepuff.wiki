@@ -11,9 +11,9 @@ We need to figure out what fields each of these models need to store aiming for 
 Design basic model services, including create, get, update, delete, etc.
 Figure out specific model services that needs to be present to get the required data for the APIs efficiently.
 #### Logic
-Design methods to interpret the requests passed from API, process the request through database operation, and then send results back to users.
+Design methods to interpret the requests passed from API, process the request through database operations, and then send results back to users in JSON format.
 #### API implementation
-Design and implement the APIs as required by the various use cases.
+Design and implement the APIs as required by the various use cases and follow Restful API design principles.
 #### Authentication
 Add in authentication to restrict user access to the database.
 
@@ -22,6 +22,7 @@ Add in authentication to restrict user access to the database.
 * The design of database in postgreSQL is also something that we need to learn about.
 * It is required in this project to include a use case where a complex search query is allowed. So we will need to learn about how to dissect the complex query and extract correct information from it for further processing.
 * We also need to learn about the conventions for API documentation, so that we could document APIs appropriately.
+* We need to learn about Restful API design principles and implement those for our API. We need to figure out the error codes to return when an API is throwing out an error.
 
 ### A high-level architecture of your application (data models and how they will likely interact)
 1. User submit request through API.

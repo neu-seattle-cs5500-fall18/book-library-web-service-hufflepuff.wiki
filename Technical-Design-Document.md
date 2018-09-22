@@ -4,9 +4,12 @@ A person has an enormous collection of books and is kind enough to lend then to 
 ### What are the big tasks that you need to accomplish
 
 #### Database Design
-Design the scheme for data models. There should be at least 2 data models for the purpose of this project, the User Model and the Book Model. 
+Design a schema for data models. 
+There should be at least 2 data models for the purpose of this project, the User Model and the Book Model.
+We need to figure out what fields each of these models need to store aiming for zero data redundancy.
 #### Database Operation
 Design basic model services, including create, get, update, delete, etc.
+Figure out specific model services that needs to be present to get the required data for the APIs efficiently.
 #### Logic
 Design methods to interpret the requests passed from API, process the request through database operation, and then send results back to users.
 #### API implementation
